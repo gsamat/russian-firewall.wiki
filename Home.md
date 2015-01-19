@@ -12,9 +12,9 @@ Table of contents:
  - How objects are deleted from the lists
 - Circumventing firewall
  - Circumventing firewall for information providers
-  - domains hopping
-  - urls hopping
-  - legal tricks 
+   - domains hopping
+   - urls hopping
+   - legal tricks 
  - Circumventing firewall for information consumers (99% traffic here!)
   - VPN
    - VPN in browser

@@ -12,24 +12,30 @@ Table of contents:
  - How objects are deleted from the lists
 - Circumventing firewall
  - Circumventing firewall for information providers
-   - domains hopping
-   - urls hopping
-   - legal tricks 
+    - how to identify if you are blocked
+      - by looking into lists
+      - monitoring traffic
+    - domains hopping
+    - urls hopping
+    - legal tricks 
  - Circumventing firewall for information consumers (99% traffic here!)
-  - VPN
-   - VPN in browser
-    - Mobile
-    - Desktop
-   - VPN in OS
-    - Mobile
-    - Desktop
+   - VPN
+     - VPN in browser
+        - Mobile
+        - Desktop
+      - VPN in OS
+        - Mobile
+        - Desktop
 - Legal framework
  - Laws
  - Pidorasts
-  - Roskomnadzor
-  - GosDuma
+    - Roskomnadzor
+    - GosDuma
 - People and organizations against Firewall
-- History
+- what do platforms do?
+  - facebook
+  - google
+  - github
 - High profile stories
 - Researches on the firewall
 - Firewalls in the other countries
@@ -37,3 +43,6 @@ Table of contents:
  - China
  - United Arab Emirates
 -- Australia
+
+
+Information is power.

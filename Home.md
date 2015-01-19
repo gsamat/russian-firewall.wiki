@@ -2,7 +2,7 @@ Purpose of this github wiki is to provide public with comprehensive information 
 
 Wiki is maintained in two languages — English and Russian.
 
-Table of contents:
+# Table of contents:
 - Technical information on the firewall
  - Objects blocked
  - How different internet providers carry out blocking

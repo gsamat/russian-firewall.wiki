@@ -32,7 +32,7 @@ Wiki is maintained in two languages — English and Russian.
     - Roskomnadzor
     - GosDuma
 - People and organizations against Firewall
-- what do platforms do?
+- What do platforms do?
   - facebook
   - google
   - github
